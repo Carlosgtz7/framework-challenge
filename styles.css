@@ -1,0 +1,205 @@
+body {
+    background-color: #FFFFF0;
+}
+
+h2 {
+  color: var(--primary-color)
+}
+
+:root {
+  --primary-color: #e91e63;
+}
+
+.navbar-brand {
+  color: white;
+  font-weight: 600;
+  font-size: 1.5rem;
+  font-family: 'Great Vibes', cursive;
+}
+
+.navbar {
+  background: #3E805B !important;
+}
+
+.nav-item a {
+  color: white !important;
+}
+
+.hero {
+  background: #3E805B;
+  color: white;
+  text-align: center;
+  padding: 8rem 1rem;
+  height: 80vh;
+  overflow: hidden;
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+}
+
+.hero h1 {
+  font-size: 3rem;
+  text-shadow: 1px 1px 6px rgba(0, 0, 0, 0.3);
+  font-family: 'Great Vibes', cursive;
+}
+
+.hero p {
+  font-size: 1.25rem;
+  margin-top: 1rem;
+  margin-bottom: 2rem;
+}
+
+/* --- Petal Falling Styling --- */
+
+.petals {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  overflow: hidden;
+  z-index: 1;
+}
+
+.petals::before,
+.petals::after {
+  content: "";
+  position: absolute;
+  top: -10%;
+  width: 15px;
+  height: 15px;
+  background: radial-gradient(circle at 30% 30%, #ffb6c1 40%, transparent 70%);
+  border-radius: 50% 50% 60% 40% / 60% 40% 50% 50%;
+  opacity: 0.8;
+  animation: fall 10s linear infinite;
+}
+
+.petals::after {
+  left: 50%;
+  animation-delay: 3s;
+}
+
+@keyframes fall {
+  0% {
+    transform: translateX(0) translateY(0) rotate(0deg);
+    opacity: 0.8;
+  }
+  50% {
+    opacity: 1;
+  }
+  100% {
+    transform: translateX(200px) translateY(100vh) rotate(360deg);
+    opacity: 0;
+  }
+}
+
+.petals span {
+  position: absolute;
+  top: -10%;
+  width: 18px;
+  height: 28px;
+  background: radial-gradient(circle at 30% 30%, #ff8fb1 20%, #ffb6c1 70%, transparent 100%);
+  border-radius: 60% 40% 70% 30% / 60% 40% 60% 40%;
+  opacity: 0.9;
+  animation: fall-diagonal linear infinite, sway ease-in-out infinite;
+  filter: blur(0.3px);
+}
+
+.petals span:nth-child(1) {
+  left: 5%;
+  background: radial-gradient(circle at 40% 30%, #ff8da1 10%, #ffc0cb 80%);
+  transform: rotate(15deg);
+  animation-duration: 11s, 3s;
+  animation-delay: 0s, 0s;
+}
+.petals span:nth-child(2) {
+  left: 20%;
+  background: radial-gradient(circle at 50% 40%, #ffa6c9 10%, #ffd6de 70%);
+  transform: rotate(-20deg);
+  animation-duration: 13s, 2.8s;
+  animation-delay: 2s, 0.5s;
+}
+.petals span:nth-child(3) {
+  left: 40%;
+  transform: rotate(10deg);
+  animation-duration: 10s, 3.5s;
+  animation-delay: 4s, 1s;
+}
+.petals span:nth-child(4) {
+  left: 60%;
+  transform: rotate(-10deg);
+  animation-duration: 12s, 2.5s;
+  animation-delay: 1s, 1.5s;
+}
+.petals span:nth-child(5) {
+  left: 80%;
+  transform: rotate(5deg);
+  animation-duration: 14s, 3s;
+  animation-delay: 3s, 0.3s;
+}
+.petals span:nth-child(6) {
+  left: 90%;
+  transform: rotate(-5deg);
+  animation-duration: 9s, 2.7s;
+  animation-delay: 5s, 1s;
+}
+
+@keyframes fall-diagonal {
+  0% {
+    transform: translate(0, 0) rotate(0deg);
+    opacity: 0.9;
+  }
+  30% {
+    transform: translate(30px, 25vh) rotate(60deg);
+    opacity: 1;
+  }
+  60% {
+    transform: translate(80px, 60vh) rotate(180deg);
+    opacity: 0.8;
+  }
+  100% {
+    transform: translate(150px, 100vh) rotate(300deg);
+    opacity: 0;
+  }
+}
+
+.btn-primary {
+  background-color: var(--primary-color);
+  border: none;
+}
+
+.btn-primary:hover {
+  background-color: #c2185b;
+}
+
+.about {
+  background-color: #fce4ec;
+  padding: 4rem 1rem;
+}
+
+footer {
+  background: #222;
+  color: white;
+  text-align: center;
+  padding: 2rem 1rem;
+}
+
+footer a {
+  color: var(--primary-color);
+  text-decoration: none;
+}
+
+footer a:hover {
+  text-decoration: underline;
+}
+
+.card-title {
+  color: var(--primary-color) !important;
+}
+
+.about-p {
+  max-width: 800px;
+}

@@ -1,11 +1,219 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
+  <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Framework Challenge</title>
-</head>
-<body>
-    
-</body>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg bg-white sticky-top">
+      <div class="container">
+        <a class="navbar-brand" href="#">Flores del Corazón</a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNav"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div
+          class="collapse navbar-collapse justify-content-end"
+          id="navbarNav"
+        >
+          <ul class="navbar-nav">
+            <li class="nav-item">
+              <a class="nav-link" href="#hero">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#products">Products</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#about">About Us</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#contact">Contact</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section
+      class="hero d-flex flex-column justify-content-center align-items-center"
+      id="hero"
+    >
+      <!-- Petals animation layer -->
+      <div class="petals">
+        <span></span><span></span><span></span><span></span><span></span
+        ><span></span>
+      </div>
+
+      <!-- Hero content -->
+      <div class="container text-center position-relative hero-content">
+        <h1 class="fw-bold">Fresh Flowers for Every Occasion</h1>
+        <p>
+          Home delivery throughout Spain. Arrangements made with love and care.
+        </p>
+        <a href="#products" class="btn btn-primary btn-lg">View Collection</a>
+      </div>
+    </section>
+
+    <!-- Products Section -->
+    <section class="py-5 text-center" id="products">
+      <div class="container">
+        <h2
+          class="text-uppercase fw-bold mb-4"          
+        >
+          Our Popular Bouquets
+        </h2>
+        <div class="row pt-4 mt-4">
+          <div class="col-md-4">
+            <div class="card h-75">
+              <img
+                src="/images/glowing.avif"
+                class="card-img-top"
+                alt="Glowing"
+              >
+              <div class="card-body text-start ps-4 pt-4">
+                <h5 class="card-title">
+                  Glowing
+                </h5>
+                <p class="card-text">
+                  starting $64
+                </p>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="card h-75">
+              <img
+                src="/images/harvest.avif"
+                class="card-img-top"
+                alt="Harvest"
+              >
+              <div class="card-body text-start ps-4 pt-4">
+                <h5 class="card-title">
+                  Harvest
+                </h5>
+                <p class="card-text">
+                  starting $72
+                </p>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="card h-75">
+              <img
+                src="/images/orchard.avif"
+                class="card-img-top"
+                alt="Orchard"
+              >
+              <div class="card-body text-start ps-4 pt-4">
+                <h5 class="card-title">
+                  Orchard
+                </h5>
+                <p class="card-text">
+                  starting $68
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="row pt-4 mt-4">
+          <div class="col-md-4">
+            <div class="card h-75">
+              <img
+                src="/images/santatellme.avif"
+                class="card-img-top"
+                alt="Santa Tell Me"
+              >
+              <div class="card-body text-start ps-4 pt-4">
+                <h5 class="card-title">
+                  Santa Tell Me
+                </h5>
+                <p class="card-text">
+                  starting $72
+                </p>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="card h-75">
+              <img
+                src="/images/snowcap.avif"
+                class="card-img-top"
+                alt="Snowcap"
+              >
+              <div class="card-body text-start ps-4 pt-4">
+                <h5 class="card-title">
+                  Snowcap
+                </h5>
+                <p class="card-text">
+                  starting $58
+                </p>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="card h-75">
+              <img
+                src="/images/watermeloncandy.avif"
+                class="card-img-top"
+                alt="Watermelon Candy"
+              >
+              <div class="card-body text-start ps-4 pt-4">
+                <h5 class="card-title">
+                  Watermelon Candy
+                </h5>
+                <p class="card-text">
+                  starting $74
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about text-center" id="about">
+      <div class="container">
+        <h2 class="fw-bold mb-3">
+          About Us
+        </h2>
+        <p class="mx-auto about-p">
+          At <strong>Flowers of the Sun</strong>, we believe every flower tells
+          a story. We’re a family-run flower shop in Madrid with over 20 years
+          of experience, dedicated to offering unique floral arrangements made
+          with fresh, local flowers. Our goal is to fill every moment of your
+          day with color and life.
+        </p>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact">
+      <div class="container">
+        <p class="mb-1">&copy; 2025 Flores del Corazón. All rights reserved.</p>
+        <p>
+          <a href="#">Privacy Policy</a> |
+          <a href="#">Terms of Service</a>
+        </p>
+      </div>
+    </footer>
+
+    <!-- Bootstrap JS Bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
 </html>
